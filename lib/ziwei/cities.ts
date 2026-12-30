@@ -699,6 +699,30 @@ export const PROVINCES: ProvinceInfo[] = [
     ],
   },
 
-  // 注：海外出生暂未支持，因 share.ts 真太阳时算法假设输入为北京时间(UTC+8)。
-  // 海外用户请把当地时间换算成北京时间再填写（或填出生时所在的中国时区相对城市）。
+  // ─── 马来西亚（Malaysia，UTC+8）────────────────────
+  {
+    name: '马来西亚',
+    cities: [
+      { name: '怡保（霹雳）', longitude: 101.09 },
+      { name: '太平（霹雳）', longitude: 100.74 },
+      { name: '吉隆坡', longitude: 101.69 },
+      { name: '八打灵再也（雪兰莪）', longitude: 101.65 },
+      { name: '莎阿南（雪兰莪）', longitude: 101.52 },
+      { name: '巴生（雪兰莪）', longitude: 101.45 },
+      { name: '槟城乔治市', longitude: 100.33 },
+      { name: '新山（柔佛）', longitude: 103.76 },
+      { name: '马六甲', longitude: 102.25 },
+      { name: '芙蓉（森美兰）', longitude: 101.94 },
+      { name: '关丹（彭亨）', longitude: 103.33 },
+      { name: '哥打峇鲁（吉兰丹）', longitude: 102.24 },
+      { name: '瓜拉登嘉楼', longitude: 103.13 },
+      { name: '亚罗士打（吉打）', longitude: 100.37 },
+      { name: '亚庇（沙巴）', longitude: 116.07 },
+      { name: '山打根（沙巴）', longitude: 118.12 },
+      { name: '古晋（砂拉越）', longitude: 110.35 },
+      { name: '美里（砂拉越）', longitude: 113.99 },
+      { name: '诗巫（砂拉越）', longitude: 111.83 },
+      { name: '纳闽', longitude: 115.24 },
+    ],
+  },
 ];
