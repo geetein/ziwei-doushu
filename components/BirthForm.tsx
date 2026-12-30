@@ -127,7 +127,9 @@ export default function BirthForm({ onSubmit, loading, initialData, onFormSave, 
     if (form.unknownTime || !form.year || !form.month || !form.day) return false;
     const y = parseInt(form.year); const m = parseInt(form.month); const d = parseInt(form.day);
     if (dstRegion) return isRegionDST(dstRegion, y, m, d);
-    return form.province ? isChinaDST(y, m, d) : false;
+    return form.province && form.province !== '马来西亚'
+  ? isChinaDST(y, m, d)
+  : false;
   })();
 
   // ─── 校验逻辑 ───────────────────────────────────────────
